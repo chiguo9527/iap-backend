@@ -1,0 +1,19 @@
+server:
+  port: "8080"
+
+database:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "password"
+  dbname: "surflare"
+
+google_play:
+  service_account_key_path: "./keys/google-play-service-account.json"
+  package_name: "com.surflare.app"
+  public_key: "YOUR_GOOGLE_PLAY_PUBLIC_KEY_BASE64"
+
+app_store:
+  shared_secret: "your_shared_secret_from_app_store_connect"
+  production_url: "https://buy.itunes.apple.com/verifyReceipt"
+  sandbox_url: "https://sandbox.itunes.apple.com/verifyReceipt"
